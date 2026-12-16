@@ -27,6 +27,5 @@ Classification experiments using the Iris dataset.
 
 ## Author
 
-Md Rinku Ali
-
+Md Rinku Ali 
 GitHub: https://github.com/alimdrinku
